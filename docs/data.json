@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T18:37:04.422149+00:00",
- "as_of_date": "2026-11-29",
+ "generated_at": "2026-11-30T14:53:04.669035+00:00",
+ "as_of_date": "2026-11-30",
  "missing_days_threshold": 3,
  "retailers": [
   {
@@ -48837,7 +48837,7 @@
   {
    "retailer": "dm",
    "status": "stale",
-   "error": "No dm price list published for 29.11.2026",
+   "error": "No dm price list published for 30.11.2026",
    "last_updated": "2026-11-16",
    "stores_count": 1,
    "total_catalog_size": 22052,
