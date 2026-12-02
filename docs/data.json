@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T01:32:07.859420+00:00",
+ "generated_at": "2026-12-02T05:26:23.905518+00:00",
  "as_of_date": "2026-12-02",
  "missing_days_threshold": 3,
  "retailers": [
@@ -27705,7 +27705,7 @@
   {
    "retailer": "spar",
    "status": "stale",
-   "error": "Client error '404 Not Found' for url 'https://www.spar.hr/datoteke_cjenici/Cjenik20261202.json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+   "error": "only 0 stores published (previous day: 144) — treating as not yet published",
    "last_updated": "2026-11-15",
    "stores_count": 144,
    "total_catalog_size": 1324486,
