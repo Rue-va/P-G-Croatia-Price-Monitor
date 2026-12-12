@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T01:10:17.094587+00:00",
+ "generated_at": "2026-12-12T03:06:11.176483+00:00",
  "as_of_date": "2026-12-12",
  "missing_days_threshold": 3,
  "retailers": [
@@ -48837,7 +48837,7 @@
   {
    "retailer": "dm",
    "status": "stale",
-   "error": "No dm price list published for 12.12.2026",
+   "error": "Client error '403 Forbidden' for url 'https://content.services.dmtech.com/rootpage-dm-shop-hr-hr/novo/promocije/nove-oznake-cijena-i-vazeci-cjenik-u-dm-u-2906632?mrclx=false'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
    "last_updated": "2026-11-16",
    "stores_count": 1,
    "total_catalog_size": 22052,
