@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31T17:49:02.502824+00:00",
- "as_of_date": "2026-12-31",
+ "generated_at": "2027-01-01T12:06:03.081645+00:00",
+ "as_of_date": "2027-01-01",
  "missing_days_threshold": 3,
  "retailers": [
   {
@@ -42047,7 +42047,7 @@
   {
    "retailer": "lidl",
    "status": "stale",
-   "error": "No price list found for 2026-12-31 (available: [])",
+   "error": "No price list found for 2027-01-01 (available: [])",
    "last_updated": "2026-11-16",
    "stores_count": 116,
    "total_catalog_size": 1649232,
@@ -48837,7 +48837,7 @@
   {
    "retailer": "dm",
    "status": "stale",
-   "error": "No dm price list published for 31.12.2026",
+   "error": "No dm price list published for 01.01.2027",
    "last_updated": "2026-11-16",
    "stores_count": 1,
    "total_catalog_size": 22052,
