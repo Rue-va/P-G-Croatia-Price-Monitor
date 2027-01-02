@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T18:00:41.190240+00:00",
- "as_of_date": "2027-01-01",
+ "generated_at": "2027-01-02T11:05:47.426741+00:00",
+ "as_of_date": "2027-01-02",
  "missing_days_threshold": 3,
  "retailers": [
   {
@@ -42047,7 +42047,7 @@
   {
    "retailer": "lidl",
    "status": "stale",
-   "error": "No price list found for 2027-01-01 (available: [])",
+   "error": "No price list found for 2027-01-02 (available: [])",
    "last_updated": "2026-11-16",
    "stores_count": 116,
    "total_catalog_size": 1649232,
@@ -48837,7 +48837,7 @@
   {
    "retailer": "dm",
    "status": "stale",
-   "error": "No dm price list published for 01.01.2027",
+   "error": "No dm price list published for 02.01.2027",
    "last_updated": "2026-11-16",
    "stores_count": 1,
    "total_catalog_size": 22052,
@@ -55532,7 +55532,7 @@
   {
    "retailer": "plodine",
    "status": "stale",
-   "error": "only 0 stores published (previous day: 154) — treating as not yet published",
+   "error": "File is not a zip file",
    "last_updated": "2026-11-23",
    "stores_count": 154,
    "total_catalog_size": 305638,
