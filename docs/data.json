@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T11:05:47.426741+00:00",
+ "generated_at": "2027-01-02T13:16:05.748411+00:00",
  "as_of_date": "2027-01-02",
  "missing_days_threshold": 3,
  "retailers": [
@@ -55532,7 +55532,7 @@
   {
    "retailer": "plodine",
    "status": "stale",
-   "error": "File is not a zip file",
+   "error": "peer closed connection without sending complete message body (received 24706802 bytes, expected 27246592)",
    "last_updated": "2026-11-23",
    "stores_count": 154,
    "total_catalog_size": 305638,
